@@ -100,3 +100,5 @@ IT 102, BSIT 1A, SY 2026–2027
 - Mark Lloyd Garde
 - Zai Paglinawan
 - John Ivan Tabangcura
+- Lance Nolasco
+- Fritz Carlson Caniel
